@@ -1,0 +1,4 @@
+interface:
+  display_name: "Miniapp Flow Doc"
+  short_description: "文档型小程序工作流 Skill 原型"
+  default_prompt: "Use $miniapp-flow-doc to study a document-based miniapp workflow skill from PRD/UI through DB/API, backend, frontend, and testing."

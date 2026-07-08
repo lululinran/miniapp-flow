@@ -1,0 +1,4 @@
+interface:
+  display_name: "Miniapp Flow"
+  short_description: "AI 辅助小程序全栈工作流 Skill"
+  default_prompt: "Use $miniapp-flow to guide a miniapp project from PRD/UI through DB/API, Egg.js backend, uni-app x frontend, tests, and evaluation."
